@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Jeshnavi!
 
-<!--
-**jeshnavisirikonda/jeshnavisirikonda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech Computer Science Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a Computer Science student passionate about technology, programming, problem-solving, and learning new skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Currently pursuing B.Tech in Computer Science.
+- 📊 Interested in Data Analytics and Technology.
+- 💻 Learning programming and web development.
+- 🌱 Improving my technical and problem-solving skills.
+- 🎯 Working towards building real-world projects.
+
+## 🛠️ Technical Skills
+
+- **Programming:** C, Python (Learning)
+- **Web Development:** HTML, CSS, JavaScript (Learning)
+- **Tools:** Git, GitHub, VS Code
+- **Currently Exploring:** Data Analytics
+
+## 📂 My Projects
+
+- 🎓 Student Management System
+- 💻 Web Development Projects
+- 📊 Beginner Programming Projects
+
+## 🎯 My Goals
+
+- Build practical real-world projects.
+- Improve programming skills.
+- Learn Data Analytics.
+- Contribute to open-source projects.
+- Become a skilled professional.
+
+## 🤝 Connect With Me
+
+- 💻 GitHub: [My GitHub Profile](https://github.com/jeshnavisirikonda)
+- 📧 Email: jeshnavisirikonda@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
